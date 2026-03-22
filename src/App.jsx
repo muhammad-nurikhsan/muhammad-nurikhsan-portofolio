@@ -402,11 +402,11 @@ function App() {
               <div className="section-line" />
             </div>
             <div className="card card-glow cert-template on-scroll" style={{ '--i': 1 }}>
-              <p className="muted">Template section — add your certificates here later.</p>
+              <p className="muted">Selected certificates and recognitions.</p>
               <ul>
-                <li>[Certificate Name] — [Issuer], [Year]</li>
-                <li>[Certificate Name] — [Issuer], [Year]</li>
-                <li>[Certificate Name] — [Issuer], [Year]</li>
+                <li>Sertifikat Asisten Praktikum Pengenalan Komputer dan Software — ITERA, 2024</li>
+                <li>Sertifikat Apresiasi Ketua Pelaksana Informatics Festival 2025 — HMIF ITERA, 2025</li>
+                <li>Sertifikat Apresiasi Staff Divisi Intrakampus — HMIF ITERA, 2026</li>
               </ul>
             </div>
           </div>
